@@ -12,3 +12,9 @@ HTTP-сервис на FastAPI, который принимает вопрос, 
 1. Установите зависимости:
    ```bash
    pip install -r requirements.txt
+
+
+   <img width="1322" height="223" alt="image" src="https://github.com/user-attachments/assets/fa76c1a1-bb1f-4912-a67f-5d77be807e17" />
+
+   <img width="1530" height="276" alt="image" src="https://github.com/user-attachments/assets/4c07dc30-7e8a-486f-9ae5-6c1152cc6152" />
+
